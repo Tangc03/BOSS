@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Third-party code bases and model weights (root-level only, so that
+# boss/models/ -- the library code -- is still tracked)
+/third_party/
+/models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Run artefacts -- no run records, verdicts or images are part of this release
+/results/
+/logs/
+/figures/
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp

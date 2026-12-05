@@ -1,0 +1,27 @@
+# Core dependencies of the BOSS release.
+#
+# The two model code bases cannot be installed from PyPI; clone them with
+#   bash scripts/shell/setup_third_party.sh
+# and point BOSS_JANUS_ROOT / BOSS_UNIAR_ROOT at the checkouts.
+#
+# The CPU-side analyses (scripts/analysis/independent_hard.py,
+# judge_agreement.py, vqa_sensitivity.py, supplementary_tables.py,
+# boss/stats.py, boss/compute.py, boss/grading.py) need *no* third-party
+# package at all -- only the Python standard library.
+
+# --- generation / judging (GPU) ---------------------------------------------
+torch>=2.1
+transformers>=4.45          # Janus-Pro and UniAR both use trust_remote_code models
+accelerate>=0.30            # device_map="cuda" for the Qwen judge
+numpy>=1.24
+pillow>=10.0
+
+# --- UniAR only --------------------------------------------------------------
+# UniAR is loaded with attn_implementation="flash_attention_2".
+# flash-attn must match the local CUDA / torch build, so install it separately:
+#   pip install flash-attn --no-build-isolation
+# flash-attn>=2.5
+
+# --- analyses / figures ------------------------------------------------------
+matplotlib>=3.7             # scripts/analysis/figures.py
+scikit-learn>=1.3           # scripts/diagnostics/verifier_calibration.py (Brier score)
