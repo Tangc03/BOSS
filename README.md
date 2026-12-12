@@ -9,7 +9,7 @@
 [![AAAI 2027](https://img.shields.io/badge/AAAI-2027-17a398?style=flat-square&labelColor=101c30)](https://github.com/Tangc03/BOSS)
 [![License: MIT](https://img.shields.io/badge/License-MIT-e3a92c?style=flat-square&labelColor=101c30)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10+-5b7ba6?style=flat-square&labelColor=101c30&logo=python&logoColor=white)](requirements.txt)
-[![Code only](https://img.shields.io/badge/Release-code%20%2B%20benchmark-e4573d?style=flat-square&labelColor=101c30)](#11-reproducibility-notes-and-limitations)
+[![Code only](https://img.shields.io/badge/Release-code-e4573d?style=flat-square&labelColor=101c30)](#11-reproducibility-notes-and-limitations)
 [![GitHub stars](https://img.shields.io/github/stars/Tangc03/BOSS?style=flat-square&labelColor=101c30&color=7a6ff0)](https://github.com/Tangc03/BOSS/stargazers)
 
 [**Project Page**](https://tangc03.github.io/BOSS.github.io/) ·
