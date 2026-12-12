@@ -424,7 +424,7 @@ python3 -m boss.compute --total_tokens 576
   title     = {When Does Test-Time Compute Help? Diversity-Preserving Search
                for Compositional Image Generation},
   author    = {Tang, Chao},
-  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  booktitle = {AAAI},
   year      = {2027}
 }
 ```
