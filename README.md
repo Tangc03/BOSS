@@ -13,7 +13,6 @@
 [![GitHub stars](https://img.shields.io/github/stars/Tangc03/BOSS?style=flat-square&labelColor=101c30&color=7a6ff0)](https://github.com/Tangc03/BOSS/stargazers)
 
 [**Project Page**](https://tangc03.github.io/BOSS.github.io/) ·
-[**Camera-Ready Paper**](paper/aaai2027_camera_ready.pdf) ·
 [**Extended Version**](paper/paper.pdf) ·
 [**Citation**](#12-citation)
 
@@ -227,7 +226,7 @@ BOSS/
 │   ├── diagnostics/           verifier calibration, UniAR latent-verify & suffix checks
 │   └── shell/                 end-to-end pipelines
 ├── data/geneval2.jsonl        800 GenEval-2 prompts + atomic VQA decomposition
-├── paper/                     camera-ready + extended version PDFs
+├── paper/                     extended version PDF
 ├── assets/                    figures used in this README
 └── results/                   not shipped — created by the scripts below
 ```
