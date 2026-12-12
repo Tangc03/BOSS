@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1524"/>
+      <stop offset="0.55" stop-color="#12203a"/>
+      <stop offset="1" stop-color="#0b1a2e"/>
+    </linearGradient>
+    <radialGradient id="glowT" cx="0.82" cy="0.2" r="0.55">
+      <stop offset="0" stop-color="#17a398" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#17a398" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowC" cx="0.62" cy="0.95" r="0.5">
+      <stop offset="0" stop-color="#e4573d" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#e4573d" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowG" cx="0.97" cy="0.75" r="0.4">
+      <stop offset="0" stop-color="#e3a92c" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#e3a92c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#glowT)"/>
+  <rect width="1200" height="320" fill="url(#glowC)"/>
+  <rect width="1200" height="320" fill="url(#glowG)"/>
+  <!-- faint token grid -->
+  <g fill="#5b7ba6" opacity="0.14">
+    <g id="row">
+      <rect x="0" y="0" width="14" height="14" rx="3"/><rect x="20" y="0" width="14" height="14" rx="3"/><rect x="40" y="0" width="14" height="14" rx="3"/><rect x="60" y="0" width="14" height="14" rx="3"/><rect x="80" y="0" width="14" height="14" rx="3"/><rect x="100" y="0" width="14" height="14" rx="3"/><rect x="120" y="0" width="14" height="14" rx="3"/><rect x="140" y="0" width="14" height="14" rx="3"/><rect x="160" y="0" width="14" height="14" rx="3"/><rect x="180" y="0" width="14" height="14" rx="3"/><rect x="200" y="0" width="14" height="14" rx="3"/><rect x="220" y="0" width="14" height="14" rx="3"/><rect x="240" y="0" width="14" height="14" rx="3"/><rect x="260" y="0" width="14" height="14" rx="3"/><rect x="280" y="0" width="14" height="14" rx="3"/><rect x="300" y="0" width="14" height="14" rx="3"/><rect x="320" y="0" width="14" height="14" rx="3"/><rect x="340" y="0" width="14" height="14" rx="3"/><rect x="360" y="0" width="14" height="14" rx="3"/><rect x="380" y="0" width="14" height="14" rx="3"/><rect x="400" y="0" width="14" height="14" rx="3"/><rect x="420" y="0" width="14" height="14" rx="3"/><rect x="440" y="0" width="14" height="14" rx="3"/><rect x="460" y="0" width="14" height="14" rx="3"/><rect x="480" y="0" width="14" height="14" rx="3"/><rect x="500" y="0" width="14" height="14" rx="3"/><rect x="520" y="0" width="14" height="14" rx="3"/><rect x="540" y="0" width="14" height="14" rx="3"/><rect x="560" y="0" width="14" height="14" rx="3"/><rect x="580" y="0" width="14" height="14" rx="3"/>
+    </g>
+    <use href="#row" x="600" y="26"/>
+    <use href="#row" x="600" y="46" opacity="0.7"/>
+    <use href="#row" x="600" y="266" opacity="0.7"/>
+    <use href="#row" x="600" y="286"/>
+  </g>
+  <!-- Phase-1 independent streams -->
+  <g>
+    <g transform="translate(620,86)">
+      <rect x="0" y="0" width="150" height="16" rx="4" fill="#5b7ba6" opacity="0.85"/>
+      <rect x="156" y="0" width="150" height="16" rx="4" fill="#7d97bd" opacity="0.55"/>
+      <text x="322" y="13" fill="#8fa6c6" font-size="12" letter-spacing="1">SAMPLE 1</text>
+    </g>
+    <g transform="translate(620,112)">
+      <rect x="0" y="0" width="150" height="16" rx="4" fill="#5b7ba6" opacity="0.85"/>
+      <rect x="156" y="0" width="150" height="16" rx="4" fill="#7d97bd" opacity="0.55"/>
+      <text x="322" y="13" fill="#8fa6c6" font-size="12" letter-spacing="1">SAMPLE 2</text>
+    </g>
+    <g transform="translate(620,138)">
+      <rect x="0" y="0" width="150" height="16" rx="4" fill="#5b7ba6" opacity="0.85"/>
+      <rect x="156" y="0" width="150" height="16" rx="4" fill="#7d97bd" opacity="0.55"/>
+      <text x="322" y="13" fill="#8fa6c6" font-size="12" letter-spacing="1">SAMPLE N</text>
+    </g>
+    <!-- top-K prefixes kept, suffixes re-rolled -->
+    <g transform="translate(620,182)">
+      <rect x="0" y="0" width="150" height="16" rx="4" fill="#2a9d8f"/>
+      <rect x="156" y="0" width="72" height="16" rx="4" fill="#17a398" opacity="0.9"/>
+      <rect x="232" y="0" width="74" height="16" rx="4" fill="#17a398" opacity="0.55"/>
+      <text x="322" y="13" fill="#5fd0c5" font-size="12" letter-spacing="1">PREFIX 1 · M SUFFIXES</text>
+    </g>
+    <g transform="translate(620,208)">
+      <rect x="0" y="0" width="150" height="16" rx="4" fill="#e4573d"/>
+      <rect x="156" y="0" width="72" height="16" rx="4" fill="#ee6c4d" opacity="0.9"/>
+      <rect x="232" y="0" width="74" height="16" rx="4" fill="#ee6c4d" opacity="0.55"/>
+      <text x="322" y="13" fill="#f0937e" font-size="12" letter-spacing="1">PREFIX 2 · M SUFFIXES</text>
+    </g>
+    <g transform="translate(620,234)">
+      <rect x="0" y="0" width="150" height="16" rx="4" fill="#e3a92c"/>
+      <rect x="156" y="0" width="72" height="16" rx="4" fill="#f0be49" opacity="0.9"/>
+      <rect x="232" y="0" width="74" height="16" rx="4" fill="#f0be49" opacity="0.55"/>
+      <text x="322" y="13" fill="#f2ca6b" font-size="12" letter-spacing="1">PREFIX K · M SUFFIXES</text>
+    </g>
+    <path d="M 770 158 L 770 176" stroke="#8fa6c6" stroke-width="2" stroke-dasharray="3 3"/>
+    <text x="782" y="172" fill="#c8d4e6" font-size="12" letter-spacing="1">TOP-K BY SELF-VERIFIER</text>
+  </g>
+  <!-- wordmark -->
+  <g transform="translate(64,74)">
+    <rect x="0" y="-22" width="252" height="30" rx="15" fill="#17a398" opacity="0.16"/>
+    <rect x="0" y="-22" width="252" height="30" rx="15" fill="none" stroke="#17a398" stroke-opacity="0.55"/>
+    <text x="16" y="-1" fill="#5fd0c5" font-size="14" font-weight="600" letter-spacing="2.5">AAAI 2027 · TEST-TIME COMPUTE</text>
+    <text x="-4" y="86" fill="#f6f4ee" font-size="92" font-weight="800" letter-spacing="6">BOSS</text>
+    <rect x="0" y="104" width="64" height="6" rx="3" fill="#e3a92c"/>
+    <rect x="72" y="104" width="24" height="6" rx="3" fill="#17a398"/>
+    <rect x="104" y="104" width="12" height="6" rx="3" fill="#e4573d"/>
+    <text x="0" y="146" fill="#c8d4e6" font-size="27" font-weight="600">Best-of-N with Suffix Search</text>
+    <text x="0" y="178" fill="#8fa6c6" font-size="17">Diversity-preserving test-time search for compositional image generation</text>
+    <text x="0" y="212" fill="#5b7ba6" font-size="13" font-family="Consolas, Menlo, monospace">N independent samples &#8594; top-K distinct prefixes &#8594; M suffix branches</text>
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="132" viewBox="0 0 1200 132" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif">
+  <g>
+    <rect x="0" y="0" width="288" height="132" rx="14" fill="#101c30"/>
+    <rect x="0" y="0" width="6" height="132" rx="3" fill="#17a398"/>
+    <text x="28" y="58" fill="#5fd0c5" font-size="40" font-weight="800">&#8722;17%</text>
+    <text x="28" y="86" fill="#f6f4ee" font-size="16" font-weight="600">compute vs Best-of-16</text>
+    <text x="28" y="110" fill="#8fa6c6" font-size="13">13.3 vs 16.0 full-generation equivalents</text>
+  </g>
+  <g transform="translate(304,0)">
+    <rect x="0" y="0" width="288" height="132" rx="14" fill="#101c30"/>
+    <rect x="0" y="0" width="6" height="132" rx="3" fill="#e3a92c"/>
+    <text x="28" y="58" fill="#f0be49" font-size="40" font-weight="800">+8.0 pp</text>
+    <text x="28" y="86" fill="#f6f4ee" font-size="16" font-weight="600">hard-prompt satisfaction</text>
+    <text x="28" y="110" fill="#8fa6c6" font-size="13">Janus-Pro, independent difficulty, p&lt;0.001</text>
+  </g>
+  <g transform="translate(608,0)">
+    <rect x="0" y="0" width="288" height="132" rx="14" fill="#101c30"/>
+    <rect x="0" y="0" width="6" height="132" rx="3" fill="#e4573d"/>
+    <text x="28" y="58" fill="#f0937e" font-size="40" font-weight="800">2 pitfalls</text>
+    <text x="28" y="86" fill="#f6f4ee" font-size="16" font-weight="600">diagnosed, then avoided</text>
+    <text x="28" y="110" fill="#8fa6c6" font-size="13">reward hacking &#183; diversity collapse</text>
+  </g>
+  <g transform="translate(912,0)">
+    <rect x="0" y="0" width="288" height="132" rx="14" fill="#101c30"/>
+    <rect x="0" y="0" width="6" height="132" rx="3" fill="#7a6ff0"/>
+    <text x="28" y="58" fill="#a89ffb" font-size="40" font-weight="800">3 models</text>
+    <text x="28" y="86" fill="#f6f4ee" font-size="16" font-weight="600">one consistent effect</text>
+    <text x="28" y="110" fill="#8fa6c6" font-size="13">Janus-Pro 7B &#183; UniAR-SFT &#183; UniAR-RL</text>
+  </g>
+</svg>
